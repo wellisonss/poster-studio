@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <circle cx="100" cy="100" r="90" fill="#FAFAF8" stroke="#1A1A1A" stroke-width="6"/>
+  <text x="100" y="86" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="46" fill="#C2410C">-30%</text>
+  <text x="100" y="126" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="700" font-size="22" fill="#1A1A1A" letter-spacing="2">DESCONTO</text>
+</svg>

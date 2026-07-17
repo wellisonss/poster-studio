@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <path d="M100 8 L124 40 L164 34 L160 74 L192 100 L160 126 L164 166 L124 160 L100 192 L76 160 L36 166 L40 126 L8 100 L40 74 L36 34 L76 40 Z" fill="#1A1A1A"/>
+  <text x="100" y="92" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="800" font-size="44" fill="#FAFAF8">NOVO</text>
+  <text x="100" y="126" text-anchor="middle" font-family="Poppins, Arial, sans-serif" font-weight="600" font-size="18" fill="#C2410C" letter-spacing="2">CHEGOU</text>
+</svg>
